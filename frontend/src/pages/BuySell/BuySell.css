@@ -1,0 +1,145 @@
+/* Buy & Sell — page-specific styles */
+
+.bs-page .bs-toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bs-page .bs-search {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+}
+
+.bs-page .bs-search:focus-within {
+  border-color: var(--green-mid);
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.12);
+}
+
+.bs-page .bs-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.bs-page .bs-sort {
+  width: auto;
+  flex: 0 0 auto;
+  background-color: var(--surface);
+}
+
+@media (max-width: 560px) {
+  .bs-page .bs-toolbar {
+    flex-direction: column;
+  }
+
+  .bs-page .bs-sort {
+    width: 100%;
+  }
+}
+
+.bs-page .bs-cats,
+.bs-page .bs-tabs {
+  margin-bottom: 14px;
+}
+
+.bs-page .bs-card {
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.bs-page .bs-card.sold {
+  opacity: 0.75;
+}
+
+.bs-page .bs-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bs-page .bs-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  background: linear-gradient(135deg, #F0FDF4, #DCFCE7);
+}
+
+.bs-page .bs-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.bs-page .bs-name {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.bs-page .bs-price {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--green-mid);
+  margin: 6px 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.bs-page .bs-desc {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bs-page .bs-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #F8FAF9;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.bs-page .bs-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.bs-page .bs-actions .fa-btn {
+  flex: 1;
+  text-decoration: none;
+}
+
+.bs-page .bs-actions .fa-icon-btn {
+  flex: 0 0 auto;
+}

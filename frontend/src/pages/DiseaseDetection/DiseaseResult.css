@@ -1,0 +1,620 @@
+.disease-report-page {
+  min-height: 100vh;
+  padding: 32px 24px 100px;
+  background: #f4f8f3;
+  color: #243529;
+  font-family: "DM Sans", sans-serif;
+}
+
+.disease-report-page .report-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.disease-report-page .report-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px;
+  border: 1px solid #dce8dc;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #176534;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.disease-report-page .report-back-button:hover {
+  background: #e9f5e9;
+  transform: translateY(-1px);
+}
+
+.disease-report-page .report-header {
+  margin: 35px 0 28px;
+}
+
+.disease-report-page .report-eyebrow,
+.disease-report-page .section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #238044;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.disease-report-page .report-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2c9a54;
+}
+
+.disease-report-page .report-header h1 {
+  margin: 12px 0 8px;
+  color: #153e25;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.disease-report-page .report-header > p {
+  max-width: 650px;
+  margin: 0;
+  color: #68776b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.disease-report-page .report-date {
+  display: inline-block;
+  margin-top: 14px;
+  color: #849087;
+  font-size: 12px;
+}
+
+.disease-report-page .diagnosis-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.5fr);
+  gap: 32px;
+  padding: 28px;
+  border: 1px solid #e1eae0;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgba(31, 70, 41, 0.06);
+}
+
+.disease-report-page .diagnosis-image-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.disease-report-page .diagnosis-image {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: 260px;
+  border-radius: 15px;
+  background: #edf3eb;
+  object-fit: cover;
+}
+
+.disease-report-page .diagnosis-image-placeholder {
+  display: grid;
+  width: 100%;
+  max-width: 340px;
+  height: 260px;
+  place-items: center;
+  border-radius: 15px;
+  background: #edf5ec;
+  font-size: 56px;
+}
+
+.disease-report-page .image-caption {
+  margin-top: 11px;
+  color: #829084;
+  font-size: 12px;
+}
+
+.disease-report-page .diagnosis-details {
+  align-self: center;
+  min-width: 0;
+}
+
+.disease-report-page .diagnosis-details h2 {
+  margin: 12px 0 9px;
+  color: #183e26;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.disease-report-page .crop-label {
+  margin: 0 0 24px;
+  color: #68776b;
+  font-size: 14px;
+}
+
+.disease-report-page .severity-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.disease-report-page .field-label {
+  color: #68776b;
+  font-size: 13px;
+}
+
+.disease-report-page .severity-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.disease-report-page .severity-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.disease-report-page .severity-low {
+  background: #e2f7e8;
+  color: #18713a;
+}
+
+.disease-report-page .severity-moderate {
+  background: #fff2cf;
+  color: #945d00;
+}
+
+.disease-report-page .severity-high {
+  background: #fde6e5;
+  color: #b42318;
+}
+
+.disease-report-page .severity-unknown {
+  background: #edf0ed;
+  color: #59645b;
+}
+
+.disease-report-page .confidence-block {
+  margin-top: 28px;
+}
+
+.disease-report-page .confidence-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: #59675d;
+  font-size: 13px;
+}
+
+.disease-report-page .confidence-heading strong {
+  color: #176534;
+  font-size: 19px;
+}
+
+.disease-report-page .confidence-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #e8eee7;
+}
+
+.disease-report-page .confidence-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4caf68, #18713a);
+  transition: width 0.5s ease;
+}
+
+.disease-report-page .confidence-note {
+  margin: 10px 0 0;
+  color: #849087;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.disease-report-page .report-section {
+  margin-top: 24px;
+  padding: 26px;
+  border: 1px solid #e2eae1;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(31, 70, 41, 0.035);
+}
+
+.disease-report-page .section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.disease-report-page .section-icon {
+  display: grid;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.disease-report-page .overview-icon {
+  background: #e9f2ff;
+  color: #245eb0;
+}
+
+.disease-report-page .symptoms-icon {
+  background: #fff3dc;
+}
+
+.disease-report-page .action-icon {
+  background: #e4f7e8;
+  color: #18713a;
+}
+
+.disease-report-page .treatment-icon {
+  background: #e9f2ff;
+  color: #245eb0;
+}
+
+.disease-report-page .section-heading h2 {
+  margin: 1px 0 5px;
+  color: #1e422b;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.disease-report-page .section-heading p {
+  margin: 0;
+  color: #849087;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.disease-report-page .overview-content {
+  color: #59675d;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.disease-report-page .overview-content p {
+  margin: 0 0 12px;
+}
+
+.disease-report-page .overview-content p:last-child {
+  margin-bottom: 0;
+}
+
+.disease-report-page .overview-content strong {
+  color: #1b5430;
+}
+
+.disease-report-page .symptom-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.disease-report-page .symptom-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border: 1px solid #e7eee5;
+  border-radius: 13px;
+  background: #fbfdfb;
+}
+
+.disease-report-page .symptom-item > span {
+  display: grid;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 10px;
+  background: #e7f4e7;
+  color: #1d7139;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.disease-report-page .symptom-item strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #294331;
+  font-size: 13px;
+}
+
+.disease-report-page .symptom-item p {
+  margin: 0;
+  color: #758078;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.disease-report-page .info-note {
+  margin: 17px 0 0;
+  color: #78857a;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.disease-report-page .report-two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.disease-report-page .action-card {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.disease-report-page .recommendation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.disease-report-page .recommendation-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #536157;
+  font-size: 13px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.disease-report-page .list-check {
+  display: grid;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4f7e8;
+  color: #18713a;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.disease-report-page .empty-state {
+  color: #849087;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.disease-report-page .treatment-caution {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #f1dfb7;
+  border-radius: 12px;
+  background: #fffaf0;
+}
+
+.disease-report-page .treatment-caution strong {
+  color: #80530c;
+  font-size: 13px;
+}
+
+.disease-report-page .treatment-caution p {
+  margin: 7px 0 0;
+  color: #806e4d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.disease-report-page .next-steps-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 28px;
+  border: 1px solid #cfe5d0;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #edf8ed, #f8fcf6);
+}
+
+.disease-report-page .next-steps-icon {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 15px;
+  background: #ffffff;
+  font-size: 25px;
+}
+
+.disease-report-page .next-steps-card h2 {
+  margin: 0 0 9px;
+  color: #194a2a;
+  font-size: 19px;
+}
+
+.disease-report-page .next-steps-card p {
+  margin: 0;
+  color: #627466;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.disease-report-page .primary-report-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #176534;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.disease-report-page .primary-report-button:hover {
+  background: #104b26;
+  transform: translateY(-1px);
+}
+
+.disease-report-page .report-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  border: 1px solid #e6e8d7;
+  border-radius: 13px;
+  background: #fbfbf6;
+}
+
+.disease-report-page .report-disclaimer > span {
+  font-size: 19px;
+}
+
+.disease-report-page .report-disclaimer strong {
+  color: #4f5d45;
+  font-size: 12px;
+}
+
+.disease-report-page .report-disclaimer p {
+  margin: 6px 0 0;
+  color: #7b8376;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+  .disease-report-page {
+    padding: 20px 15px 80px;
+  }
+
+  .disease-report-page .report-header {
+    margin-top: 28px;
+  }
+
+  .disease-report-page .diagnosis-card {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 20px;
+    border-radius: 17px;
+  }
+
+  .disease-report-page .diagnosis-image,
+  .disease-report-page .diagnosis-image-placeholder {
+    max-width: 100%;
+    height: 240px;
+  }
+
+  .disease-report-page .diagnosis-details h2 {
+    font-size: 27px;
+  }
+
+  .disease-report-page .report-section {
+    padding: 21px 17px;
+  }
+
+  .disease-report-page .report-two-column {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .disease-report-page .symptom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .disease-report-page .next-steps-card {
+    padding: 22px 18px;
+    gap: 13px;
+  }
+
+  .disease-report-page .next-steps-icon {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
+
+  .disease-report-page .next-steps-card h2 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .disease-report-page .confidence-fill,
+  .disease-report-page .report-back-button,
+  .disease-report-page .primary-report-button {
+    transition: none;
+  }
+}
+
+.disease-report-page .feature-bars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px 24px;
+}
+
+.disease-report-page .feature-bar-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  margin-bottom: 6px;
+  color: #3f5446;
+}
+
+.disease-report-page .feature-green_coverage { background: linear-gradient(90deg, #4ade80, #16a34a); }
+.disease-report-page .feature-disease_lesions { background: linear-gradient(90deg, #a16207, #78350f); }
+.disease-report-page .feature-yellow_patches { background: linear-gradient(90deg, #fde047, #eab308); }
+.disease-report-page .feature-rust_spots { background: linear-gradient(90deg, #fb923c, #c2410c); }
+
+.disease-report-page .alternatives {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed #d6e2d8;
+}
+
+.disease-report-page .alternatives ul {
+  list-style: none;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.disease-report-page .alternatives li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #f4f8f3;
+  font-size: 13.5px;
+}

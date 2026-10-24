@@ -1,0 +1,28 @@
+{
+  "watch": [
+    "server.js",
+    "controllers",
+    "routes",
+    "middleware",
+    "models",
+    "config"
+  ],
+  "ignore": [
+    "ml/**",
+    "node_modules/**",
+    "**/data/**",
+    "**/models/**",
+    "**/venv/**",
+    "**/.venv/**",
+    "**/train-venv/**",
+    "**/__pycache__/**",
+    "**/*.pt",
+    "**/*.pth",
+    "**/*.onnx",
+    "**/*.jpg",
+    "**/*.jpeg",
+    "**/*.png"
+  ],
+  "ext": "js,json",
+  "delay": "500"
+}

@@ -1,0 +1,68 @@
+/* FarmAssist bottom navigation */
+.footerContainer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border, #E5E7EB);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.footerContainer .tabBar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 6px 8px 8px;
+}
+
+.footerContainer .tabButton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 4px;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted, #6B7280);
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.footerContainer .tabButton:hover {
+  color: var(--green-mid, #16A34A);
+  background: rgba(22, 163, 74, 0.06);
+}
+
+.footerContainer .tabIcon {
+  font-size: 22px;
+  transition: transform 0.2s ease;
+}
+
+.footerContainer .tabLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+.footerContainer .tabButton.active {
+  color: var(--green-mid, #16A34A);
+}
+
+.footerContainer .tabButton.active .tabIcon {
+  transform: translateY(-1px) scale(1.08);
+}
+
+.footerContainer .tabButton.active .tabLabel {
+  font-weight: 700;
+}

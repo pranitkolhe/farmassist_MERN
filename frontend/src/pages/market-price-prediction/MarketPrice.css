@@ -1,0 +1,840 @@
+/* Market Prices Styles - FarmAssist Modern Green Theme */
+
+.marketAppContainer {
+  min-height: 100%;
+  background: var(--green-bg, #F0F7F2) !important;
+  color: var(--ink, #111827) !important;
+  color-scheme: light !important;
+}
+
+.marketAppContainer .pageWrapper {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 96px;
+  background: var(--green-bg, #F0F7F2);
+}
+
+/* Header Section */
+.marketAppContainer .marketHeader {
+  background: var(--header-gradient, linear-gradient(135deg, #0F4A1E 0%, #166534 50%, #16A34A 100%));
+  padding: 20px 20px 24px;
+  color: #FFFFFF;
+  box-shadow: 0 4px 16px rgba(15, 74, 30, 0.15);
+}
+
+.marketAppContainer .marketHeaderContent {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.marketAppContainer .backButton {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.marketAppContainer .backButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-2px);
+}
+
+.marketAppContainer .marketHeaderTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.marketAppContainer .marketTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.marketAppContainer .marketSubtitle {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Main Content */
+.marketAppContainer .mainContent {
+  flex: 1;
+}
+
+.marketAppContainer .contentWrapper {
+  padding: 18px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Crop Selection Section */
+.marketAppContainer .cropSelectionSection {
+  background: #FFFFFF;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.marketAppContainer .cropSelectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.marketAppContainer .cropSelectionIcon {
+  font-size: 28px;
+}
+
+.marketAppContainer .cropLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.marketAppContainer .cropSubLabel {
+  font-size: 12px;
+  color: #6B7280;
+  margin: 2px 0 0;
+}
+
+.marketAppContainer .cropSelect {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #16A34A;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  background: #F9FAFB;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+  margin-bottom: 14px;
+}
+
+.marketAppContainer .cropSelect:focus {
+  border-color: #15803D;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+.marketAppContainer .quickCropChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.marketAppContainer .cropChip {
+  background: #F3F4F6;
+  border: 1px solid #E5E7EB;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.marketAppContainer .cropChip:hover {
+  background: #E5E7EB;
+  color: #111827;
+}
+
+.marketAppContainer .cropChipActive {
+  background: #16A34A !important;
+  color: #FFFFFF !important;
+  border-color: #16A34A !important;
+  box-shadow: 0 2px 6px rgba(22, 163, 74, 0.3);
+}
+
+/* Loading State */
+.marketAppContainer .loadingContainer {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.marketAppContainer .loadingSpinner {
+  width: 36px;
+  height: 36px;
+  border: 4px solid #E5E7EB;
+  border-top-color: #16A34A;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.marketAppContainer .loadingText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4B5563;
+  margin: 0;
+}
+
+/* Current Price Card */
+.marketAppContainer .currentPriceCard {
+  background: linear-gradient(135deg, #0F4A1E 0%, #166534 50%, #16A34A 100%);
+  padding: 22px;
+  border-radius: 20px;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(22, 101, 52, 0.22);
+}
+
+.marketAppContainer .currentPriceCard::after {
+  content: "🌾";
+  position: absolute;
+  right: -10px;
+  bottom: -15px;
+  font-size: 96px;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.marketAppContainer .priceCardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.marketAppContainer .priceCardTag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #BBF7D0;
+  margin-bottom: 4px;
+}
+
+.marketAppContainer .priceCardHeader {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0;
+  color: #FFFFFF;
+  letter-spacing: -0.4px;
+}
+
+.marketAppContainer .priceChangeBadge {
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.marketAppContainer .priceCardAmount {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.marketAppContainer .currencySymbol {
+  font-size: 26px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.marketAppContainer .amountNumber {
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.marketAppContainer .priceUnit {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-left: 4px;
+}
+
+.marketAppContainer .priceCardMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.marketAppContainer .metaPill {
+  background: rgba(255, 255, 255, 0.16);
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.marketAppContainer .metaPillLabel {
+  opacity: 0.8;
+}
+
+.marketAppContainer .metaPillValue {
+  font-weight: 700;
+}
+
+.marketAppContainer .textSuccess {
+  color: #86EFAC;
+}
+
+/* Section Header Shared */
+.marketAppContainer .sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.marketAppContainer .sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.marketAppContainer .sectionBadge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #166534;
+  background: #DCFCE7;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+/* Chart Section */
+.marketAppContainer .chartSection {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.marketAppContainer .chartContainer {
+  margin-top: 8px;
+}
+
+.marketAppContainer .chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 180px;
+  gap: 10px;
+  padding: 24px 8px 10px;
+  border-bottom: 2px solid #E5E7EB;
+  margin-bottom: 12px;
+}
+
+.marketAppContainer .chartBar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  position: relative;
+  justify-content: flex-end;
+}
+
+.marketAppContainer .barValueBadge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #166534;
+  margin-bottom: 6px;
+}
+
+.marketAppContainer .barFill {
+  width: 100%;
+  max-width: 44px;
+  background: linear-gradient(180deg, #22C55E 0%, #16A34A 100%);
+  border-radius: 8px 8px 3px 3px;
+  position: relative;
+  min-height: 24px;
+  transition: all 0.3s ease;
+}
+
+.marketAppContainer .barFill:hover {
+  background: linear-gradient(180deg, #4ADE80 0%, #15803D 100%);
+  transform: translateY(-2px);
+}
+
+.marketAppContainer .barLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4B5563;
+  margin-top: 8px;
+}
+
+.marketAppContainer .priceRangeFooter {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6B7280;
+  padding-top: 4px;
+}
+
+/* Mandi Section */
+.marketAppContainer .mandiSection {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.marketAppContainer .mandiList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.marketAppContainer .mandiCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  transition: all 0.2s ease;
+}
+
+.marketAppContainer .mandiCard:hover {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+  transform: translateY(-1px);
+}
+
+.marketAppContainer .mandiCardBest {
+  background: #F0FDF4;
+  border: 1px solid #86EFAC;
+}
+
+.marketAppContainer .mandiLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.marketAppContainer .mandiNameRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.marketAppContainer .mandiName {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.marketAppContainer .bestPriceBadge {
+  background: #16A34A;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.marketAppContainer .mandiDetails {
+  font-size: 12px;
+  color: #6B7280;
+  display: flex;
+  gap: 6px;
+}
+
+.marketAppContainer .mandiDist {
+  color: #166534;
+  font-weight: 600;
+}
+
+.marketAppContainer .mandiPriceSection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.marketAppContainer .mandiPriceLabel {
+  font-size: 10px;
+  color: #6B7280;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.marketAppContainer .mandiPriceValue {
+  font-size: 18px;
+  font-weight: 800;
+  color: #15803D;
+  line-height: 1.1;
+}
+
+.marketAppContainer .mandiUnit {
+  font-size: 11px;
+  color: #6B7280;
+}
+
+/* Profit Section */
+.marketAppContainer .profitSection {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.marketAppContainer .quantitySelector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.marketAppContainer .qtyLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4B5563;
+}
+
+.marketAppContainer .qtyInput {
+  width: 60px;
+  padding: 4px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+  border: 1.5px solid #16A34A;
+  border-radius: 8px;
+  text-align: center;
+  background: #F9FAFB;
+}
+
+.marketAppContainer .qtyUnit {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+}
+
+.marketAppContainer .profitCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.marketAppContainer .profitGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.marketAppContainer .profitMetricItem {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.marketAppContainer .metricLabel {
+  font-size: 11px;
+  color: #6B7280;
+  font-weight: 600;
+}
+
+.marketAppContainer .metricVal {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.marketAppContainer .profitHighlightBanner {
+  background: linear-gradient(135deg, #DCFCE7 0%, #BBF7D0 100%);
+  border: 1px solid #86EFAC;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marketAppContainer .highlightSub {
+  font-size: 12px;
+  font-weight: 600;
+  color: #166534;
+}
+
+.marketAppContainer .highlightAmt {
+  font-size: 24px;
+  font-weight: 900;
+  color: #14532D;
+}
+
+.marketAppContainer .marginBadge {
+  background: #166534;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.marketAppContainer .calculationSummary {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.marketAppContainer .summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #4B5563;
+}
+
+.marketAppContainer .summaryLabel {
+  font-weight: 500;
+}
+
+.marketAppContainer .summaryValue {
+  font-weight: 700;
+  color: #111827;
+}
+
+.marketAppContainer .summaryTotalRow {
+  border-top: 1px solid #E5E7EB;
+  padding-top: 8px;
+  margin-top: 2px;
+}
+
+.marketAppContainer .summaryTotalVal {
+  color: #15803D;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* Best Time / Advisory Section */
+.marketAppContainer .bestTimeSection {
+  background: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.marketAppContainer .bestTimeCard {
+  padding: 18px;
+  background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%);
+  border-left: 5px solid #16A34A;
+}
+
+.marketAppContainer .advisoryHeader {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.marketAppContainer .advisoryIcon {
+  font-size: 24px;
+}
+
+.marketAppContainer .bestTimePeriod {
+  font-size: 15px;
+  font-weight: 700;
+  color: #14532D;
+  margin: 0 0 4px;
+}
+
+.marketAppContainer .bestTimeDescription {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.marketAppContainer .advisoryTip {
+  background: #DCFCE7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #166534;
+  line-height: 1.4;
+  margin-top: 6px;
+}
+
+/* Desktop Responsive Layout */
+@media (min-width: 768px) {
+  .marketAppContainer .marketHeader {
+    padding: 24px 32px 28px;
+  }
+
+  .marketAppContainer .contentWrapper {
+    padding: 24px 32px;
+    gap: 22px;
+  }
+
+  .marketAppContainer .mandiList {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .marketAppContainer .profitGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .marketAppContainer .contentWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .marketAppContainer .cropSelectionSection,
+  .marketAppContainer .currentPriceCard,
+  .marketAppContainer .bestTimeSection {
+    grid-column: 1 / -1;
+  }
+}
+/* ── Live data additions ── */
+.marketAppContainer .mkTrendSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.marketAppContainer .mkAxisLabel {
+  font-size: 20px;
+  fill: #6B7280;
+  font-weight: 600;
+}
+
+.marketAppContainer .mkValueLabel {
+  font-size: 21px;
+  fill: #166534;
+  font-weight: 800;
+}
+
+.marketAppContainer .priceChangeBadge.down {
+  background: rgba(254, 226, 226, 0.95);
+  color: #B91C1C;
+}
+
+.marketAppContainer .priceChangeNote {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.marketAppContainer .loadingHint {
+  font-size: 12px;
+  color: #9CA3AF;
+  margin-top: 4px;
+}
+
+.marketAppContainer .mandiLeft {
+  min-width: 0;
+}
+
+.marketAppContainer .mandiBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 2px;
+}
+
+.marketAppContainer .mandiBadges:empty {
+  display: none;
+}
+
+.marketAppContainer .localBadge {
+  background: #DBEAFE;
+  color: #1E40AF;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.marketAppContainer .mandiPriceSection {
+  flex: 0 0 auto;
+  text-align: right;
+}
+
+.marketAppContainer .showMoreBtn {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px dashed #86EFAC;
+  background: #F0FDF4;
+  color: #166534;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.marketAppContainer .profitHint {
+  font-size: 12.5px;
+  color: #6B7280;
+  margin: -6px 0 12px;
+}
+
+.marketAppContainer .profitHighlightBanner.loss {
+  background: linear-gradient(135deg, #FEF2F2, #FEE2E2);
+  border-color: #FECACA;
+}
+
+.marketAppContainer .profitHighlightBanner.loss .highlightAmt {
+  color: #B91C1C;
+}
+
+.marketAppContainer .advisoryTip + .advisoryTip {
+  margin-top: 8px;
+}

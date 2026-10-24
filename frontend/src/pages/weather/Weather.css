@@ -1,0 +1,1598 @@
+/* ==========================================================================
+   FarmAssist Weather & Agricultural Meteorology Styles
+   Theme: Liquid Crystal & Modern Emerald Green Design System
+   ========================================================================== */
+
+/* Root Container */
+.weatherAppContainer {
+  min-height: 100%;
+  width: 100%;
+  background-color: var(--green-bg, #F0F7F2) !important;
+  color: var(--ink, #111827) !important;
+  color-scheme: light !important;
+  box-sizing: border-box;
+}
+
+.weatherAppContainer *,
+.weatherAppContainer *::before,
+.weatherAppContainer *::after {
+  box-sizing: border-box;
+}
+
+.weatherAppContainer .pageWrapper {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 96px;
+  background-color: var(--green-bg, #F0F7F2);
+}
+
+/* ==========================================================================
+   1. Header Section
+   ========================================================================== */
+.weatherAppContainer .weatherHeader {
+  background: var(--header-gradient, linear-gradient(135deg, #0F4A1E 0%, #166534 50%, #16A34A 100%));
+  padding: 18px 16px 20px;
+  color: #FFFFFF;
+  box-shadow: 0 4px 20px rgba(15, 74, 30, 0.16);
+  position: relative;
+  z-index: 10;
+}
+
+.weatherAppContainer .weatherHeaderContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 1040px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.weatherAppContainer .weatherBackButton {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  backdrop-filter: blur(4px);
+}
+
+.weatherAppContainer .weatherBackButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-2px);
+}
+
+.weatherAppContainer .weatherHeaderTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.weatherAppContainer .headerSubBadge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #BBF7D0;
+}
+
+.weatherAppContainer .weatherTitle {
+  font-size: 19px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .weatherRefreshButton {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+  backdrop-filter: blur(4px);
+}
+
+.weatherAppContainer .weatherRefreshButton:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.weatherAppContainer .refreshSpin {
+  animation: spinRefresh 0.85s linear infinite;
+}
+
+@keyframes spinRefresh {
+  to { transform: rotate(360deg); }
+}
+
+/* Location Selector Bar */
+.weatherAppContainer .weatherLocationBar {
+  max-width: 1040px;
+  margin: 14px auto 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 14px;
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .weatherLocationBar:hover {
+  background: rgba(255, 255, 255, 0.24);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.weatherAppContainer .locationBarLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.weatherAppContainer .locationPinIcon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .locationInfoText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.weatherAppContainer .locationBarName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .locationUpdatedSub {
+  font-size: 10px;
+  color: #D1FAE5;
+  font-weight: 500;
+}
+
+.weatherAppContainer .locationChangeAction {
+  font-size: 12px;
+  font-weight: 700;
+  color: #BBF7D0;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 5px 11px;
+  border-radius: 10px;
+  cursor: pointer;
+  flex-shrink: 0;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .locationChangeAction:hover {
+  background: rgba(0, 0, 0, 0.32);
+}
+
+/* ==========================================================================
+   2. Main Content Layout
+   ========================================================================== */
+.weatherAppContainer .weatherMainContent {
+  flex: 1;
+  width: 100%;
+}
+
+.weatherAppContainer .weatherContentWrapper {
+  padding: 16px;
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+/* Loading Banner */
+.weatherAppContainer .weatherLoadingBanner {
+  background: #DCFCE7;
+  border: 1px solid #86EFAC;
+  color: #14532D;
+  padding: 10px 14px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease;
+}
+
+.weatherAppContainer .loadingPulseDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16A34A;
+  animation: pulseDot 1.2s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.6); opacity: 0.4; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   3. Hero Weather Card (Liquid Crystal Emerald)
+   ========================================================================== */
+.weatherAppContainer .heroWeatherCard {
+  background: linear-gradient(135deg, #0A3816 0%, #14532D 45%, #0F766E 100%);
+  padding: 20px 18px;
+  border-radius: 20px;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(15, 74, 30, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Liquid Crystal Lighting Accent */
+.weatherAppContainer .heroCardGlow {
+  position: absolute;
+  top: -60px;
+  right: -50px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(187, 247, 208, 0.25) 0%, rgba(255, 255, 255, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Condition Variants */
+.weatherAppContainer .condition-sunny {
+  background: linear-gradient(135deg, #0A3816 0%, #15803D 50%, #0D9488 100%);
+}
+
+.weatherAppContainer .condition-cloudy {
+  background: linear-gradient(135deg, #1E3A2F 0%, #1E4E3D 50%, #334155 100%);
+}
+
+.weatherAppContainer .condition-rain {
+  background: linear-gradient(135deg, #0B3629 0%, #115E59 50%, #1E3A8A 100%);
+}
+
+.weatherAppContainer .condition-thunder {
+  background: linear-gradient(135deg, #1A2E35 0%, #1E3A8A 50%, #4C1D95 100%);
+}
+
+.weatherAppContainer .condition-fog {
+  background: linear-gradient(135deg, #1F3F34 0%, #374151 50%, #4B5563 100%);
+}
+
+.weatherAppContainer .condition-drizzle {
+  background: linear-gradient(135deg, #0D452B 0%, #0E7490 50%, #1E40AF 100%);
+}
+
+/* Hero Card Top Row */
+.weatherAppContainer .heroCardTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.weatherAppContainer .heroConditionPill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.weatherAppContainer .heroConditionIcon {
+  font-size: 38px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+  flex-shrink: 0;
+  animation: floatSubtle 3s ease-in-out infinite;
+}
+
+@keyframes floatSubtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.weatherAppContainer .heroConditionTextWrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.weatherAppContainer .heroConditionBadge {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .heroDateLabel {
+  font-size: 12px;
+  color: #D1FAE5;
+  font-weight: 500;
+  margin-top: 1px;
+}
+
+.weatherAppContainer .heroHighLowBadge {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 16px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .tempHigh {
+  color: #FEF08A;
+}
+
+.weatherAppContainer .tempDivider {
+  opacity: 0.4;
+  font-weight: 400;
+}
+
+.weatherAppContainer .tempLow {
+  color: #A7F3D0;
+}
+
+/* Hero Temp Row */
+.weatherAppContainer .heroTempRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 6px 0 16px;
+  position: relative;
+  z-index: 1;
+  flex-wrap: wrap;
+}
+
+.weatherAppContainer .heroTempNumberWrap {
+  display: flex;
+  align-items: flex-start;
+  line-height: 0.95;
+}
+
+.weatherAppContainer .heroTempNum {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.weatherAppContainer .heroTempUnit {
+  font-size: 26px;
+  font-weight: 700;
+  color: #BBF7D0;
+  margin-top: 2px;
+  margin-left: 2px;
+}
+
+.weatherAppContainer .heroSuitabilityChip {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 20px;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  max-width: 100%;
+}
+
+.weatherAppContainer .chipIcon {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .chipText {
+  font-size: 12px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+/* Agro Metrics 4-Pod Grid */
+.weatherAppContainer .agroMetricsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.weatherAppContainer .metricCard {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .metricCard:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.weatherAppContainer .metricIconWrap {
+  font-size: 22px;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weatherAppContainer .metricData {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.weatherAppContainer .metricLabel {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .metricValue {
+  font-size: 15px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 1px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .metricStatusTag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 6px;
+  display: inline-block;
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .tagSafe {
+  background: rgba(34, 197, 94, 0.3);
+  color: #BBF7D0;
+  border: 1px solid rgba(134, 239, 172, 0.4);
+}
+
+.weatherAppContainer .tagWarning {
+  background: rgba(245, 158, 11, 0.3);
+  color: #FEF08A;
+  border: 1px solid rgba(253, 224, 71, 0.4);
+}
+
+.weatherAppContainer .tagInfo {
+  background: rgba(59, 130, 246, 0.25);
+  color: #BFDBFE;
+  border: 1px solid rgba(147, 197, 253, 0.4);
+}
+
+/* ==========================================================================
+   4. Segmented Navigation Tabs
+   ========================================================================== */
+.weatherAppContainer .weatherNavTabs {
+  background: #FFFFFF;
+  padding: 5px;
+  border-radius: 16px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  display: flex;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  width: 100%;
+}
+
+.weatherAppContainer .weatherTabBtn {
+  flex: 1;
+  padding: 10px 8px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4B5563;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .weatherTabBtn:hover {
+  color: #111827;
+  background: #F3F4F6;
+}
+
+.weatherAppContainer .tabBtnIcon {
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .tabBtnLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .tabBtnActive {
+  background: #16A34A !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.25);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   5. Section Header & Badges
+   ========================================================================== */
+.weatherAppContainer .sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.weatherAppContainer .sectionTitleWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.weatherAppContainer .sectionTitle {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+.weatherAppContainer .sectionSubtitle {
+  font-size: 12px;
+  color: #6B7280;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.weatherAppContainer .sectionBadge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #166534;
+  background: #DCFCE7;
+  border: 1px solid #86EFAC;
+  padding: 3px 9px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .viewMoreLink {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: #16A34A;
+  cursor: pointer;
+  padding: 4px 6px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.weatherAppContainer .viewMoreLink:hover {
+  color: #15803D;
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   6. Tab 1: Field Operations & Overview
+   ========================================================================== */
+.weatherAppContainer .operationsCard {
+  background: #FFFFFF;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.weatherAppContainer .feasibilityGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.weatherAppContainer .feasibilityItem {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  padding: 14px 16px;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.weatherAppContainer .feasibilityItem:hover {
+  border-color: #CBD5E1;
+  background: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.weatherAppContainer .itemSafe {
+  border-left: 4px solid #16A34A !important;
+}
+
+.weatherAppContainer .itemCaution {
+  border-left: 4px solid #F59E0B !important;
+}
+
+.weatherAppContainer .itemInfo {
+  border-left: 4px solid #3B82F6 !important;
+}
+
+.weatherAppContainer .feasibilityTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.weatherAppContainer .feasibilityTitleRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.weatherAppContainer .feasibilityIcon {
+  font-size: 22px;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .feasibilityTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.weatherAppContainer .feasibilityParamText {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6B7280;
+  display: block;
+  margin-top: 1px;
+}
+
+.weatherAppContainer .statusTag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .tagGreen {
+  background: #DCFCE7;
+  color: #166534;
+  border: 1px solid #86EFAC;
+}
+
+.weatherAppContainer .tagAmber {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FCD34D;
+}
+
+.weatherAppContainer .tagBlue {
+  background: #DBEAFE;
+  color: #1E40AF;
+  border: 1px solid #93C5FD;
+}
+
+.weatherAppContainer .feasibilityDesc {
+  font-size: 13px;
+  color: #4B5563;
+  line-height: 1.45;
+  margin: 2px 0 0;
+}
+
+/* Quick Outlook Card */
+.weatherAppContainer .quickOutlookCard {
+  background: #FFFFFF;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.weatherAppContainer .miniForecastList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weatherAppContainer .miniForecastRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #F9FAFB;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .miniForecastRow:hover {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+
+.weatherAppContainer .miniRowToday {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+
+.weatherAppContainer .miniDayCol {
+  display: flex;
+  flex-direction: column;
+  min-width: 65px;
+}
+
+.weatherAppContainer .miniDayName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.weatherAppContainer .miniDateSub {
+  font-size: 11px;
+  color: #6B7280;
+}
+
+.weatherAppContainer .miniConditionCol {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.weatherAppContainer .miniCondIcon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .miniCondText {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.weatherAppContainer .miniRainCol {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  padding: 3px 8px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .rainDropIcon {
+  font-size: 12px;
+}
+
+.weatherAppContainer .rainPercent {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1D4ED8;
+}
+
+.weatherAppContainer .miniTempCol {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  flex-shrink: 0;
+  min-width: 50px;
+  justify-content: flex-end;
+}
+
+.weatherAppContainer .miniMaxTemp {
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.weatherAppContainer .miniTempSep {
+  color: #9CA3AF;
+  font-size: 11px;
+}
+
+.weatherAppContainer .miniMinTemp {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+}
+
+/* ==========================================================================
+   7. Tab 2: 7-Day Extended Forecast Cards
+   ========================================================================== */
+.weatherAppContainer .forecastCardList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.weatherAppContainer .detailedForecastCard {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  padding: 14px 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.weatherAppContainer .detailedForecastCard:hover {
+  border-color: #86EFAC;
+  background: #F0FDF4;
+}
+
+.weatherAppContainer .forecastCardToday {
+  border: 1.5px solid #16A34A;
+  background: #F0FDF4;
+}
+
+.weatherAppContainer .forecastCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.weatherAppContainer .forecastDayGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.weatherAppContainer .forecastDayTitle {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.weatherAppContainer .forecastDateSub {
+  font-size: 12px;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+.weatherAppContainer .todayPill {
+  background: #16A34A;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.weatherAppContainer .forecastCondBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  background: #F3F4F6;
+  padding: 3px 9px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .forecastCondIcon {
+  font-size: 16px;
+}
+
+.weatherAppContainer .forecastCondText {
+  white-space: nowrap;
+}
+
+/* 3-Metric Responsive Grid */
+.weatherAppContainer .forecastDetailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  align-items: center;
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #E5E7EB;
+}
+
+.weatherAppContainer .forecastDetailBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.weatherAppContainer .detailBlockLabel {
+  font-size: 10px;
+  color: #6B7280;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .rainRiskBarContainer {
+  height: 5px;
+  background: #E2E8F0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 3px 0 2px;
+  width: 100%;
+}
+
+.weatherAppContainer .rainRiskBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #3B82F6 0%, #1D4ED8 100%);
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.weatherAppContainer .detailBlockVal {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1F2937;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .detailBlockSub {
+  font-size: 10px;
+  color: #6B7280;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .tempSpanBlock {
+  align-items: flex-end;
+}
+
+.weatherAppContainer .tempSpanRow {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.weatherAppContainer .tempSpanMax {
+  font-size: 15px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.weatherAppContainer .tempSpanSlash {
+  color: #9CA3AF;
+  font-size: 12px;
+}
+
+.weatherAppContainer .tempSpanMin {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6B7280;
+}
+
+/* ==========================================================================
+   8. Tab 3: Crop Advisory & Meteorological Alerts
+   ========================================================================== */
+.weatherAppContainer .alertsSection {
+  margin-bottom: 20px;
+}
+
+.weatherAppContainer .alertsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.weatherAppContainer .weatherAlertCard {
+  display: flex;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  align-items: flex-start;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.weatherAppContainer .alert-warning {
+  background: #FEF2F2;
+  border-left: 5px solid #EF4444;
+  border: 1px solid #FECACA;
+}
+
+.weatherAppContainer .alert-advisory {
+  background: #EFF6FF;
+  border-left: 5px solid #3B82F6;
+  border: 1px solid #BFDBFE;
+}
+
+.weatherAppContainer .alertCardIcon {
+  font-size: 24px;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .alertCardBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.weatherAppContainer .alertCardTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 3px;
+}
+
+.weatherAppContainer .alertCardDesc {
+  font-size: 13px;
+  color: #4B5563;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.weatherAppContainer .advisoryCardsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.weatherAppContainer .guidanceCard {
+  background: #FFFFFF;
+  border: 1px solid rgba(22, 101, 52, 0.12);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .guidanceCard:hover {
+  border-color: #86EFAC;
+}
+
+.weatherAppContainer .guidanceHighlight {
+  background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%);
+  border: 1.5px solid #86EFAC;
+}
+
+.weatherAppContainer .guidanceIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weatherAppContainer .guidanceContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.weatherAppContainer .guidanceTag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #166534;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.weatherAppContainer .guidanceText {
+  font-size: 13.5px;
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ==========================================================================
+   9. Location Preset Modal (Sheet on mobile, Centered Dialog on desktop)
+   ========================================================================== */
+.weatherAppContainer .locationModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(5px);
+  z-index: 9999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: fadeInModal 0.2s ease;
+}
+
+@keyframes fadeInModal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.weatherAppContainer .locationModalCard {
+  background: #FFFFFF;
+  border-radius: 24px 24px 0 0;
+  width: 100%;
+  max-width: 540px;
+  max-height: 85vh;
+  padding: 20px 18px 30px;
+  overflow-y: auto;
+  box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.25);
+  animation: slideUpModal 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes slideUpModal {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.weatherAppContainer .modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  gap: 10px;
+}
+
+.weatherAppContainer .modalTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+.weatherAppContainer .modalSubtitle {
+  font-size: 12px;
+  color: #6B7280;
+  margin: 2px 0 0;
+}
+
+.weatherAppContainer .modalCloseBtn {
+  background: #F3F4F6;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+  color: #4B5563;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .modalCloseBtn:hover {
+  background: #E5E7EB;
+  color: #111827;
+}
+
+.weatherAppContainer .gpsLocationBtn {
+  width: 100%;
+  background: linear-gradient(135deg, #DCFCE7 0%, #BBF7D0 100%);
+  border: 1.5px solid #86EFAC;
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.weatherAppContainer .gpsLocationBtn:hover {
+  background: #BBF7D0;
+  transform: translateY(-1px);
+}
+
+.weatherAppContainer .gpsIcon {
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .gpsTextGroup {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.weatherAppContainer .gpsTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #14532D;
+}
+
+.weatherAppContainer .gpsSubtitle {
+  font-size: 11px;
+  color: #166534;
+}
+
+/* Preset Search Bar */
+.weatherAppContainer .presetSearchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.weatherAppContainer .searchIcon {
+  position: absolute;
+  left: 12px;
+  font-size: 15px;
+  pointer-events: none;
+  color: #9CA3AF;
+}
+
+.weatherAppContainer .presetSearchInput {
+  width: 100%;
+  padding: 10px 36px 10px 36px;
+  background: #F9FAFB;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 12px;
+  font-size: 13.5px;
+  color: #111827;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.weatherAppContainer .presetSearchInput:focus {
+  border-color: #16A34A;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+.weatherAppContainer .clearSearchBtn {
+  position: absolute;
+  right: 10px;
+  background: #E5E7EB;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4B5563;
+  cursor: pointer;
+}
+
+.weatherAppContainer .presetsDivider {
+  text-align: center;
+  margin: 4px 0 12px;
+  position: relative;
+}
+
+.weatherAppContainer .presetsDivider span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6B7280;
+  background: #FFFFFF;
+  padding: 0 10px;
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+.weatherAppContainer .presetsDivider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #E5E7EB;
+}
+
+.weatherAppContainer .presetsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.weatherAppContainer .presetItemBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.weatherAppContainer .presetItemBtn:hover {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+
+.weatherAppContainer .presetItemActive {
+  background: #F0FDF4;
+  border-color: #16A34A;
+}
+
+.weatherAppContainer .presetPin {
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.weatherAppContainer .presetTextWrap {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.weatherAppContainer .presetName {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.weatherAppContainer .presetState {
+  font-size: 11px;
+  color: #6B7280;
+}
+
+.weatherAppContainer .presetCheck {
+  color: #16A34A;
+  font-weight: 800;
+  font-size: 12px;
+  background: #DCFCE7;
+  padding: 2px 8px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.weatherAppContainer .noPresetsFound {
+  padding: 24px 16px;
+  text-align: center;
+  color: #6B7280;
+  font-size: 13px;
+}
+
+.weatherAppContainer .resetSearchBtn {
+  background: #16A34A;
+  color: #FFFFFF;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   10. Responsive Breakpoints
+   ========================================================================== */
+
+/* Mobile devices under 400px */
+@media (max-width: 400px) {
+  .weatherAppContainer .weatherHeader {
+    padding: 14px 12px 16px;
+  }
+
+  .weatherAppContainer .weatherContentWrapper {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .weatherAppContainer .weatherTitle {
+    font-size: 17px;
+  }
+
+  .weatherAppContainer .heroWeatherCard {
+    padding: 16px 14px;
+  }
+
+  .weatherAppContainer .heroTempNum {
+    font-size: 52px;
+  }
+
+  .weatherAppContainer .heroConditionIcon {
+    font-size: 32px;
+  }
+
+  .weatherAppContainer .agroMetricsGrid {
+    gap: 8px;
+  }
+
+  .weatherAppContainer .metricCard {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .weatherAppContainer .metricIconWrap {
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+  }
+
+  .weatherAppContainer .metricValue {
+    font-size: 13.5px;
+  }
+
+  .weatherAppContainer .weatherTabBtn {
+    font-size: 11.5px;
+    padding: 8px 4px;
+    gap: 4px;
+  }
+
+  .weatherAppContainer .tabBtnIcon {
+    font-size: 13px;
+  }
+
+  .weatherAppContainer .forecastDetailsGrid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .weatherAppContainer .tempSpanBlock {
+    align-items: flex-start;
+  }
+}
+
+/* Tablets (min-width: 640px) */
+@media (min-width: 640px) {
+  .weatherAppContainer .weatherHeader {
+    padding: 20px 24px 22px;
+  }
+
+  .weatherAppContainer .weatherContentWrapper {
+    padding: 20px 24px;
+    gap: 20px;
+  }
+
+  .weatherAppContainer .agroMetricsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .weatherAppContainer .feasibilityGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktops (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .weatherAppContainer .tabOverview {
+    display: grid;
+    grid-template-columns: 1.8fr 1.2fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .weatherAppContainer .operationsCard {
+    margin-bottom: 0;
+  }
+
+  .weatherAppContainer .locationModalOverlay {
+    align-items: center;
+  }
+
+  .weatherAppContainer .locationModalCard {
+    border-radius: 24px;
+    max-height: 80vh;
+    animation: fadeInModal 0.25s ease;
+  }
+}

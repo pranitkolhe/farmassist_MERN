@@ -1,0 +1,225 @@
+/* Government Schemes — page-specific styles */
+
+.gs-page .gs-banner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  border-radius: var(--card-radius);
+  border: 1px solid #BBF7D0;
+  background: linear-gradient(135deg, #F0FDF4, #DCFCE7);
+  color: var(--ink);
+  text-align: left;
+}
+
+.gs-page button.gs-banner {
+  cursor: pointer;
+}
+
+.gs-page .gs-banner.warn {
+  border-color: #FDE68A;
+  background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+}
+
+.gs-page .gs-banner strong {
+  display: block;
+  font-size: 15px;
+}
+
+.gs-page .gs-banner-icon {
+  font-size: 26px;
+}
+
+.gs-page .gs-banner-sub {
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.gs-page .gs-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 12px;
+}
+
+.gs-page .gs-search:focus-within {
+  border-color: var(--green-mid);
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.12);
+}
+
+.gs-page .gs-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.gs-page .gs-tabs {
+  margin-bottom: 16px;
+}
+
+.gs-page .gs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gs-page .gs-card {
+  margin: 0 !important;
+  border-left: 4px solid var(--border);
+}
+
+.gs-page .gs-card.eligible {
+  border-left-color: var(--green-mid);
+}
+
+.gs-page .gs-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.gs-page .gs-icon {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  background: #F3F4F6;
+}
+
+.gs-page .gs-title-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.gs-page .gs-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.gs-page .gs-full {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.gs-page .gs-desc {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.gs-page .gs-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.gs-page .gs-amount,
+.gs-page .gs-timing {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.gs-page .gs-amount {
+  background: #ECFDF5;
+  color: #166534;
+}
+
+.gs-page .gs-timing {
+  background: #F3F4F6;
+  color: var(--ink-secondary);
+}
+
+.gs-page .gs-elig {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12.5px;
+}
+
+.gs-page .gs-elig strong {
+  font-size: 13px;
+}
+
+.gs-page .gs-elig.yes {
+  background: #F0FDF4;
+  color: #166534;
+}
+
+.gs-page .gs-elig.no {
+  background: #FEF2F2;
+  color: #991B1B;
+}
+
+.gs-page .gs-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+}
+
+.gs-page .gs-sub-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.gs-page .gs-details ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.gs-page .gs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.gs-page .gs-actions .fa-btn-primary {
+  margin-left: auto;
+}
+
+.gs-page .gs-applied {
+  margin-left: auto;
+}
+
+.gs-page .gs-link {
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 12.5px;
+  text-decoration: underline;
+  cursor: pointer;
+}

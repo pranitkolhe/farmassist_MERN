@@ -1,0 +1,797 @@
+/* Page Layout */
+.yield-monitoring {
+  min-height: 100%;
+  background: var(--green-bg, #F0F7F2);
+  font-family: var(--ion-font-family, 'DM Sans', sans-serif);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 90px;
+}
+
+/* Header */
+.yield-monitoring .yield-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  color: white;
+  background: var(--header-gradient, linear-gradient(135deg, #0F4A1E 0%, #166534 50%, #16A34A 100%));
+  box-shadow: 0 4px 16px rgba(15, 74, 30, 0.15);
+}
+
+.yield-monitoring .back-button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.yield-monitoring .back-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-2px);
+}
+
+.yield-monitoring .yield-header h1 {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+/* Content */
+.yield-monitoring .yield-content {
+  padding: 20px;
+  flex: 1;
+  max-width: 1040px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Loading State */
+.yield-monitoring .yield-loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: #4B5563;
+  gap: 16px;
+}
+
+.yield-monitoring .yield-spinner {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #DCFCE7;
+  border-top-color: #16A34A;
+  border-radius: 50%;
+  animation: spinYield 0.8s linear infinite;
+}
+
+@keyframes spinYield {
+  to { transform: rotate(360deg); }
+}
+
+/* Summary Cards */
+.yield-monitoring .summary-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.yield-monitoring .summary-card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(22, 101, 52, 0.1);
+}
+
+.yield-monitoring .summary-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6B7280;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.yield-monitoring .summary-card-icon {
+  font-size: 20px;
+}
+
+.yield-monitoring .summary-card-value {
+  font-size: 30px;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.yield-monitoring .summary-card-subtitle {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #16A34A;
+  font-weight: 600;
+}
+
+.yield-monitoring .summary-card-detail {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+/* Section Header */
+.yield-monitoring .section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.yield-monitoring .section-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+.yield-monitoring .calendar-shortcut-btn {
+  background: #FFFFFF;
+  border: 1px solid rgba(22, 163, 74, 0.3);
+  color: #16A34A;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.yield-monitoring .calendar-shortcut-btn:hover {
+  background: #F0FDF4;
+  border-color: #16A34A;
+}
+
+/* Crop Cards */
+.yield-monitoring .crops-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.yield-monitoring .crop-card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(22, 101, 52, 0.1);
+  transition: all 0.2s ease;
+}
+
+.yield-monitoring .crop-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.yield-monitoring .crop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.yield-monitoring .crop-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.yield-monitoring .crop-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.yield-monitoring .crop-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+.yield-monitoring .activity-sync-pill {
+  font-size: 11px;
+  font-weight: 700;
+  background: #DCFCE7;
+  color: #166534;
+  border: 1px solid #86EFAC;
+  padding: 3px 9px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.yield-monitoring .crop-subtitle {
+  font-size: 13px;
+  color: #6B7280;
+  font-weight: 500;
+  margin: 0;
+}
+
+.yield-monitoring .crop-status-badge {
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.yield-monitoring .crop-status-badge.good {
+  background: #DCFCE7;
+  color: #166534;
+  border: 1px solid #86EFAC;
+}
+
+.yield-monitoring .crop-status-badge.fair {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FCD34D;
+}
+
+.yield-monitoring .crop-status-badge.poor {
+  background: #FEE2E2;
+  color: #DC2626;
+  border: 1px solid #FCA5A5;
+}
+
+/* Growth Progress Section */
+.yield-monitoring .growth-progress-section {
+  margin: 14px 0 12px;
+}
+
+.yield-monitoring .progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.yield-monitoring .progress-percentage {
+  font-weight: 800;
+  color: #16A34A;
+}
+
+.yield-monitoring .progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: #E5E7EB;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.yield-monitoring .progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #16A34A 0%, #22C55E 100%);
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+
+/* Next Activity Banner */
+.yield-monitoring .next-activity-banner {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: 12px;
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #14532D;
+  margin-bottom: 14px;
+}
+
+.yield-monitoring .next-activity-icon {
+  font-size: 15px;
+}
+
+.yield-monitoring .next-activity-text {
+  flex: 1;
+}
+
+.yield-monitoring .next-activity-date {
+  color: #166534;
+  font-weight: 700;
+}
+
+/* Crop Metrics Grid */
+.yield-monitoring .crop-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0;
+  background: #F9FAFB;
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid #E5E7EB;
+}
+
+.yield-monitoring .metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.yield-monitoring .metric-label {
+  font-size: 11px;
+  color: #6B7280;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.yield-monitoring .metric-value {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.yield-monitoring .quality-score-val {
+  color: #15803D;
+}
+
+.yield-monitoring .harvest-date-val {
+  color: #1E40AF;
+  font-size: 14px;
+}
+
+/* Analysis Button */
+.yield-monitoring .analysis-button {
+  width: 100%;
+  border: 1.5px solid #16A34A;
+  background: #FFFFFF;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #166534;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.yield-monitoring .analysis-button:hover {
+  background: #DCFCE7;
+  color: #14532D;
+}
+
+/* Empty State */
+.yield-monitoring .empty-state {
+  text-align: center;
+  margin-top: 40px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 40px 20px;
+  border: 1px solid rgba(22, 101, 52, 0.1);
+}
+
+.yield-monitoring .empty-state-icon {
+  font-size: 44px;
+  margin-bottom: 12px;
+}
+
+.yield-monitoring .empty-state-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.yield-monitoring .empty-state-text {
+  font-size: 14px;
+  color: #6B7280;
+  max-width: 380px;
+  margin: 6px auto 16px;
+}
+
+.yield-monitoring .add-crop-cta-btn {
+  background: #16A34A;
+  color: #FFFFFF;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.yield-monitoring .add-crop-cta-btn:hover {
+  background: #15803D;
+}
+
+/* ========================================================
+   Detailed Analysis Modal Styles
+   ======================================================== */
+.yield-monitoring .analysis-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 16px;
+  animation: fadeInModal 0.25s ease;
+}
+
+@keyframes fadeInModal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.yield-monitoring .analysis-modal {
+  width: 100%;
+  max-width: 560px;
+  max-height: 88vh;
+  background: #FFFFFF;
+  border-radius: 22px;
+  padding: 24px 22px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.yield-monitoring .analysis-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 12px;
+  border-bottom: 1px solid #E5E7EB;
+  padding-bottom: 14px;
+}
+
+.yield-monitoring .analysis-modal-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+.yield-monitoring .analysis-modal-sub {
+  font-size: 13px;
+  color: #6B7280;
+  margin: 2px 0 0;
+}
+
+.yield-monitoring .close-modal-btn {
+  background: #F3F4F6;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+  color: #4B5563;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.yield-monitoring .close-modal-btn:hover {
+  background: #E5E7EB;
+  color: #111827;
+}
+
+.yield-monitoring .analysis-modal-content {
+  overflow-y: auto;
+  padding-right: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Sync Status Box */
+.yield-monitoring .sync-status-box {
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.yield-monitoring .sync-status-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.yield-monitoring .sync-status-icon {
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.yield-monitoring .sync-box-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #14532D;
+  margin: 0;
+}
+
+.yield-monitoring .sync-box-sub {
+  font-size: 12px;
+  color: #166534;
+  margin: 2px 0 0;
+}
+
+.yield-monitoring .sync-next-task {
+  background: #FFFFFF;
+  border: 1px solid #BBF7D0;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.yield-monitoring .sync-tag-label {
+  font-weight: 700;
+  color: #166534;
+}
+
+.yield-monitoring .sync-tag-val {
+  color: #1F2937;
+  font-weight: 600;
+}
+
+/* Modal Section Titles */
+.yield-monitoring .modal-section-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Health Metrics */
+.yield-monitoring .health-metrics-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.yield-monitoring .health-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.yield-monitoring .metric-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.yield-monitoring .metric-bar-container {
+  height: 8px;
+  background: #E5E7EB;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.yield-monitoring .soil-bar-fill {
+  background: linear-gradient(90deg, #16A34A 0%, #22C55E 100%);
+}
+
+.yield-monitoring .water-bar-fill {
+  background: linear-gradient(90deg, #2563EB 0%, #3B82F6 100%);
+}
+
+.yield-monitoring .health-summary-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.yield-monitoring .summary-pill-box {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.yield-monitoring .pill-box-label {
+  font-size: 11px;
+  color: #6B7280;
+  font-weight: 600;
+}
+
+.yield-monitoring .pest-risk-pill {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.yield-monitoring .risk-low {
+  color: #166534;
+}
+
+.yield-monitoring .risk-medium {
+  color: #D97706;
+}
+
+.yield-monitoring .risk-high {
+  color: #DC2626;
+}
+
+.yield-monitoring .weather-impact-val {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+/* Nutrients Grid */
+.yield-monitoring .nutrients-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.yield-monitoring .nutrient-card {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+}
+
+.yield-monitoring .nutrient-name {
+  font-size: 11px;
+  color: #6B7280;
+  font-weight: 600;
+}
+
+.yield-monitoring .nutrient-val {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.yield-monitoring .nutrient-status {
+  font-size: 10px;
+  font-weight: 700;
+  color: #166534;
+  background: #DCFCE7;
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+/* Recommendations */
+.yield-monitoring .recommendations-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.yield-monitoring .recommendation-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.yield-monitoring .rec-bullet {
+  color: #16A34A;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.yield-monitoring .rec-text {
+  font-size: 12.5px;
+  color: #374151;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Modal Footer */
+.yield-monitoring .analysis-modal-footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #E5E7EB;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.yield-monitoring .modal-action-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.yield-monitoring .modal-action-btn.primary {
+  background: #16A34A;
+  color: #FFFFFF;
+  border: none;
+}
+
+.yield-monitoring .modal-action-btn.primary:hover {
+  background: #15803D;
+}
+
+.yield-monitoring .modal-action-btn.secondary {
+  background: #F3F4F6;
+  color: #4B5563;
+  border: 1px solid #E5E7EB;
+}
+
+.yield-monitoring .modal-action-btn.secondary:hover {
+  background: #E5E7EB;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .yield-monitoring .summary-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .yield-monitoring .crop-metrics {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .yield-monitoring .analysis-modal {
+    padding: 18px 16px;
+    max-height: 92vh;
+  }
+
+  .yield-monitoring .nutrients-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

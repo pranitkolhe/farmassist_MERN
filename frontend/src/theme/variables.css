@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
+
+:root {
+  color-scheme: light !important;
+
+  /* FarmAssist Core Brand Palette */
+  --green-deep: #0F4A1E;
+  --green-mid: #16A34A;
+  --green-bright: #22C55E;
+  --green-pale: #DCFCE7;
+  --green-bg: #F0F7F2;
+  --ink: #111827;
+  --ink-secondary: #374151;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+  --surface: #FFFFFF;
+
+  /* Card & Shadow System */
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+  --card-radius: 16px;
+
+  /* Brand Header Gradients */
+  --header-gradient: linear-gradient(135deg, #0F4A1E 0%, #166534 50%, #16A34A 100%);
+  --hero-gradient: linear-gradient(135deg, #0F4A1E 0%, #166534 40%, #16A34A 80%, #22C55E 100%);
+
+  /* Ionic Overrides for Brand Cohesion */
+  --ion-font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ion-background-color: #F0F7F2 !important;
+  --ion-background-color-rgb: 240, 247, 242 !important;
+  --ion-text-color: #111827 !important;
+  --ion-text-color-rgb: 17, 24, 39 !important;
+  --ion-item-background: #ffffff !important;
+  --ion-card-background: #ffffff !important;
+  --ion-color-primary: #16A34A;
+  --ion-color-primary-rgb: 22, 163, 74;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #15803d;
+  --ion-color-primary-tint: #22c55e;
+}
+
+html, body {
+  color-scheme: light !important;
+  font-family: var(--ion-font-family);
+  background: var(--green-bg, #F0F7F2) !important;
+  color: var(--ink, #111827) !important;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Force light surface on all Ionic containers */
+ion-app, ion-page, ion-content {
+  color-scheme: light !important;
+  --background: var(--green-bg, #F0F7F2) !important;
+  --color: var(--ink, #111827) !important;
+  background: var(--green-bg, #F0F7F2) !important;
+  color: var(--ink, #111827) !important;
+}
+
+ion-content::part(background) {
+  background: var(--green-bg, #F0F7F2) !important;
+}
+
+/* Global reset (previously duplicated in several page stylesheets) */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
