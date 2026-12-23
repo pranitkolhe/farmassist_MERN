@@ -1,0 +1,108 @@
+.cr-page { padding: 16px 16px 96px; max-width: 980px; margin: 0 auto; font-family: inherit; color: #111827; }
+.cr-topbar { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 16px; }
+.cr-back { width: 40px; height: 40px; border-radius: 50%; border: 1px solid #E5E7EB; background: #fff; font-size: 20px; cursor: pointer; }
+.cr-title { margin: 0; font-size: 26px; color: #0F4A1E; }
+.cr-sub { margin: 4px 0 0; color: #6B7280; }
+.cr-card { background: #fff; border: 1px solid #E5E7EB; border-radius: 14px; padding: 16px; margin: 12px 0; }
+.cr-muted { color: #6B7280; }
+.cr-error { color: #991B1B; background: #FEF2F2; border-color: #FECACA; }
+.cr-error button, .cr-btn { border: 0; border-radius: 10px; padding: 10px 16px; cursor: pointer; background: #E5E7EB; font-weight: 600; }
+.cr-btn.primary { background: #16A34A; color: #fff; }
+.cr-btn:disabled { opacity: .6; cursor: default; }
+.cr-crop-picker { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 20px; }
+.cr-crop-chip { display: flex; gap: 10px; align-items: center; text-align: left; background: #fff; border: 2px solid #E5E7EB; border-radius: 14px; padding: 10px 14px; cursor: pointer; }
+.cr-crop-chip.active { border-color: #16A34A; background: #F0FDF4; }
+.cr-crop-chip span { display: flex; flex-direction: column; }
+.cr-crop-chip small { color: #6B7280; }
+.cr-crop-emoji { font-size: 22px; }
+.cr-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0; }
+.cr-print-hint { color: #6B7280; font-size: 13px; }
+.cr-note { background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 10px; padding: 10px 12px; margin: 12px 0; font-size: 14px; }
+
+.cr-report { background: #fff; border: 1px solid #D1D5DB; border-radius: 4px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+.cr-letterhead { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: linear-gradient(135deg, #0F4A1E, #16A34A); color: #fff; padding: 20px 24px; }
+.cr-brand { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 800; letter-spacing: .2px; }
+.cr-brand-leaf { font-size: 30px; }
+.cr-letterhead-right { display: flex; flex-direction: column; text-align: right; font-size: 13px; opacity: .95; }
+.cr-letterhead-right strong { font-size: 16px; }
+.cr-report-head { display: flex; justify-content: space-between; gap: 16px; padding: 22px 24px 0; }
+.cr-report-head h2 { margin: 0 0 4px; font-size: 26px; color: #0F4A1E; }
+.cr-report-head p { margin: 0; color: #6B7280; }
+.cr-report-date { text-align: right; color: #6B7280; font-size: 13px; }
+.cr-report-date strong { color: #111827; }
+.cr-scorecards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; padding: 20px 24px 0; }
+.cr-score { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+.cr-score span { font-size: 12px; color: #6B7280; text-transform: uppercase; letter-spacing: .4px; }
+.cr-score strong { font-size: 16px; color: #0F4A1E; }
+.cr-section { padding: 20px 24px 0; }
+.cr-section:last-of-type { padding-bottom: 8px; }
+.cr-section h3 { margin: 0 0 12px; font-size: 19px; color: #0F4A1E; border-bottom: 2px solid #DCFCE7; padding-bottom: 6px; }
+.cr-section h4 { margin: 14px 0 8px; color: #111827; }
+.cr-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.cr-table th, .cr-table td { border: 1px solid #E5E7EB; padding: 8px 10px; text-align: left; }
+.cr-table th { background: #F9FAFB; }
+.cr-chart-block { background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 12px; padding: 14px; margin-top: 14px; }
+.cr-chart-note { color: #6B7280; font-size: 13px; margin: 10px 0 0; }
+.cr-bars { display: flex; flex-direction: column; gap: 10px; }
+.cr-bar-row { display: grid; grid-template-columns: 110px 1fr 44px; gap: 10px; align-items: center; font-size: 14px; }
+.cr-bar-track { height: 14px; background: #E5E7EB; border-radius: 999px; overflow: hidden; }
+.cr-bar-fill { height: 100%; border-radius: 999px; }
+.cr-bar-value { text-align: right; font-weight: 700; }
+.cr-ai { background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 14px; padding: 16px; }
+.cr-ai-summary { font-size: 16px; line-height: 1.55; margin: 0 0 14px; }
+.cr-ai-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cr-ai-grid p { margin: 4px 0 0; line-height: 1.5; color: #374151; }
+.cr-steps { line-height: 1.6; padding-left: 4px; list-style: none; }
+.cr-steps li { margin: 6px 0; }
+.cr-source { color: #6B7280; font-size: 13px; }
+.cr-progress-row { display: flex; gap: 16px; align-items: center; }
+.cr-ring-wrap { display: flex; flex-direction: column; align-items: center; gap: 2px; color: #6B7280; font-size: 12px; flex-shrink: 0; }
+.cr-list { line-height: 1.55; }
+.cr-report-footer { border-top: 2px solid #0F4A1E; margin: 22px 24px 24px; padding-top: 12px; color: #6B7280; font-size: 13px; line-height: 1.5; }
+
+@media (max-width: 720px) {
+  .cr-scorecards { grid-template-columns: repeat(2, 1fr); }
+  .cr-ai-grid { grid-template-columns: 1fr; }
+  .cr-letterhead { flex-direction: column; align-items: flex-start; }
+  .cr-letterhead-right { text-align: left; }
+  .cr-bar-row { grid-template-columns: 84px 1fr 36px; }
+}
+
+.cr-score:nth-child(2) { background: #EFF6FF; border-color: #BFDBFE; }
+.cr-score:nth-child(3) { background: #FFFBEB; border-color: #FDE68A; }
+.cr-score:nth-child(4) { background: #F5F3FF; border-color: #DDD6FE; }
+.cr-score:nth-child(5) { background: #FEF2F2; border-color: #FECACA; }
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  /* Browsers strip backgrounds by default in print. Without this, the
+     letterhead gradient, scorecards and chart bars print as blank white. */
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  html, body { background: #fff !important; height: auto !important; overflow: visible !important; }
+  /* Ionic puts the page inside a fixed-height scroll container. In print
+     that container clips everything below the first screen to one page.
+     Un-clip every layer so the whole report can flow over many pages. */
+  ion-app, ion-router-outlet, ion-page, .ion-page, ion-content, ion-content::part(scroll) {
+    position: static !important;
+    display: block !important;
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    contain: none !important;
+    transform: none !important;
+  }
+  ion-content::part(background) { display: none !important; }
+  .cr-no-print { display: none !important; }
+  .cr-page { padding: 0; max-width: none; overflow: visible !important; height: auto !important; }
+  .cr-report { border: 0; box-shadow: none; border-radius: 0; overflow: visible !important; height: auto !important; }
+  /* Let long sections and tables break across pages instead of being
+     forced onto one page (the old break-inside: avoid-page rule) and
+     clipped. Only small blocks stay together. */
+  .cr-section { break-inside: auto !important; page-break-inside: auto !important; }
+  .cr-letterhead, .cr-report-head, .cr-scorecards, .cr-chart-block, .cr-progress-row { break-inside: avoid; page-break-inside: avoid; }
+  .cr-table { break-inside: auto !important; }
+  .cr-table thead { display: table-header-group; }
+  .cr-table tr { break-inside: avoid; page-break-inside: avoid; }
+  .cr-avoid-break { break-inside: avoid; }
+  .cr-report-footer { break-inside: avoid; }
+}

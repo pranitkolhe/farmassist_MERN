@@ -41,6 +41,7 @@ import SignUp from './pages/Signup/Signup';
 import ForgotPassword from './pages/ForgotPassword/ForgotPassword';
 import ResetPassword from './pages/ForgotPassword/ResetPassword';
 import ChangePassword from './pages/ForgotPassword/ChangePassword';
+import CropReports from './pages/CropReports/CropReports';
 import { isLoggedIn } from './utils/auth';
 
 setupIonicReact();
@@ -66,6 +67,7 @@ const PRIVATE_ROUTES: [string, React.FC][] = [
   ['/disease-detection', DiseaseDetection],
   ['/disease-result', DiseaseResult],
   ['/yeild-prediction', YeildPrediction],
+  ['/crop-reports', CropReports],
   ['/change-password', ChangePassword],
 ];
 

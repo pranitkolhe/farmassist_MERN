@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "FarmAssist",
+    "slug": "farmassist",
+    "scheme": "farmassist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.farmassist.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.farmassist.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "FarmAssist uses your location to show local weather and auto-fill temperature when adding a crop."
+        }
+      ],
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

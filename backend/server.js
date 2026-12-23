@@ -42,6 +42,7 @@ app.use("/api", require("./routes/yieldRoutes"));
 app.use("/api/equipment", require("./routes/equipmentRoutes"));
 app.use("/api/community", require("./routes/communityRoutes"));
 app.use("/api/fertilizers", require("./routes/fertilizerRoutes"));
+app.use("/api/reports", require("./routes/reportRoutes"));
 app.get("/api/dashboard", authMiddleware, getDashboard);
 
 // Unknown API routes return JSON instead of Express's HTML page

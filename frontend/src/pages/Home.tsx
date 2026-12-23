@@ -55,6 +55,7 @@ const FEATURES = [
   { icon: '📋', title: 'Gov. Schemes', sub: 'Subsidies & insurance', color: '#4F46E5', bg: '#E0E7FF', url: '/gov-schemes' },
   { icon: '🛒', title: 'Buy & Sell', sub: 'Equipment marketplace', color: '#0D9488', bg: '#CCFBF1', url: '/buy-sell' },
   { icon: '👥', title: 'Community', sub: 'Ask farmers & experts', color: '#E11D48', bg: '#FFE4E6', url: '/community' },
+  { icon: '📄', title: 'Crop Reports', sub: 'Download a professional report', color: '#0F4A1E', bg: '#DCFCE7', url: '/crop-reports' },
 ];
 
 const Home: React.FC = () => {

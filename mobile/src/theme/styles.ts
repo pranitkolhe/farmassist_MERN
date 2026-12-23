@@ -1,0 +1,73 @@
+import { StyleSheet } from 'react-native';
+import { colors, radius } from './colors';
+
+/** Shared StyleSheet — the React Native equivalent of the website's fa-* classes. */
+export const styles = StyleSheet.create({
+  page: { flex: 1, backgroundColor: colors.greenBg },
+  scrollContent: { padding: 16, paddingBottom: 32 },
+  card: {
+    backgroundColor: colors.surface,
+    borderRadius: radius,
+    padding: 16,
+    marginBottom: 12,
+    borderWidth: 1,
+    borderColor: colors.border,
+  },
+  title: { fontSize: 20, fontWeight: '700', color: colors.ink },
+  subtitle: { fontSize: 14, color: colors.muted, marginTop: 2 },
+  label: { fontSize: 14, fontWeight: '600', color: colors.inkSecondary, marginBottom: 6 },
+  input: {
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
+    fontSize: 16,
+    color: colors.ink,
+  },
+  inputError: { borderColor: colors.error },
+  fieldError: { color: colors.error, fontSize: 13, marginTop: 4 },
+  primaryButton: {
+    backgroundColor: colors.greenMid,
+    borderRadius: 12,
+    paddingVertical: 14,
+    alignItems: 'center',
+    marginTop: 8,
+  },
+  primaryButtonDisabled: { opacity: 0.6 },
+  primaryButtonText: { color: '#fff', fontSize: 16, fontWeight: '700' },
+  secondaryButton: {
+    borderWidth: 1,
+    borderColor: colors.greenMid,
+    borderRadius: 12,
+    paddingVertical: 12,
+    alignItems: 'center',
+    marginTop: 8,
+  },
+  secondaryButtonText: { color: colors.greenDeep, fontSize: 15, fontWeight: '700' },
+  linkText: { color: colors.greenMid, fontWeight: '700' },
+  errorBox: {
+    backgroundColor: colors.errorBg,
+    borderRadius: 10,
+    padding: 12,
+    marginBottom: 12,
+  },
+  errorText: { color: colors.error, fontSize: 14 },
+  successBox: {
+    backgroundColor: colors.greenPale,
+    borderRadius: 10,
+    padding: 12,
+    marginBottom: 12,
+  },
+  successText: { color: colors.greenDeep, fontSize: 14 },
+  infoBox: {
+    backgroundColor: colors.blueBg,
+    borderRadius: 10,
+    padding: 12,
+    marginBottom: 12,
+  },
+  infoText: { color: colors.blue, fontSize: 14 },
+  mutedText: { color: colors.muted, fontSize: 14, lineHeight: 20 },
+  centered: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
+});

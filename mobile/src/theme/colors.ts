@@ -1,0 +1,25 @@
+export const colors = {
+  greenDeep: '#0F4A1E',
+  greenMid: '#16A34A',
+  greenBright: '#22C55E',
+  greenPale: '#DCFCE7',
+  greenBg: '#F0F7F2',
+  ink: '#111827',
+  inkSecondary: '#374151',
+  muted: '#6B7280',
+  border: '#E5E7EB',
+  surface: '#FFFFFF',
+  error: '#DC2626',
+  errorBg: '#FEE2E2',
+  warnBg: '#FFFBEB',
+  blue: '#2563EB',
+  blueBg: '#DBEAFE',
+  amber: '#CA8A04',
+  amberBg: '#FEF9C3',
+  purple: '#7C3AED',
+  purpleBg: '#EDE9FE',
+  teal: '#0D9488',
+  tealBg: '#CCFBF1',
+} as const;
+
+export const radius = 16;
